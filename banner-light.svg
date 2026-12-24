@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Iam zico, Android Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F1F5FD"/>
+      <stop offset="1" stop-color="#E8EDFB"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.16" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sphere" cx="0.34" cy="0.28" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.2" stop-color="#BAE6FD"/>
+      <stop offset="0.52" stop-color="#3B82F6"/>
+      <stop offset="0.8" stop-color="#312E81"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </radialGradient>
+    <radialGradient id="specular" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#6366F1" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="ringB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="floor" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#334155" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="330" fill="url(#bg)"/>
+  <rect width="1200" height="330" fill="url(#grid)"/>
+  <rect width="1200" height="330" fill="url(#glowA)"/>
+  <rect width="1200" height="330" fill="url(#glowB)"/>
+  <rect x="0" y="329" width="1200" height="1" fill="#0EA5E9" fill-opacity="0.35"/>
+
+  <g transform="translate(966,163)">
+    <ellipse cx="0" cy="118" rx="120" ry="22" fill="url(#floor)" filter="url(#soft)"/>
+    <ellipse cx="0" cy="0" rx="150" ry="46" fill="none" stroke="url(#ringA)" stroke-width="2.4" transform="rotate(-18)" opacity="0.95"/>
+    <ellipse cx="0" cy="0" rx="150" ry="46" fill="none" stroke="url(#ringB)" stroke-width="1.6" transform="rotate(24)" opacity="0.9"/>
+    <circle cx="4" cy="8" r="88" fill="#1E293B" opacity="0.10"/>
+    <circle cx="0" cy="0" r="88" fill="url(#sphere)"/>
+    <ellipse cx="-30" cy="-40" rx="30" ry="20" fill="url(#specular)" transform="rotate(-25 -30 -40)" opacity="0.9"/>
+    <path d="M-88 0 A88 88 0 0 0 88 0" fill="none" stroke="#E0F2FE" stroke-opacity="0.4" stroke-width="2"/>
+    <circle cx="136" cy="-28" r="6" fill="#0EA5E9"/>
+    <circle cx="136" cy="-28" r="12" fill="#0EA5E9" opacity="0.22" filter="url(#soft)"/>
+  </g>
+
+  <g font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif">
+    <text x="78" y="152" font-size="100" font-weight="800" letter-spacing="-2" fill="url(#title)">iam zico</text>
+    <rect x="82" y="178" width="196" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="82" y="214" font-size="19" font-weight="600" letter-spacing="7" fill="#0369A1">ANDROID DEVELOPER</text>
+    <text x="82" y="252" font-size="16" letter-spacing="1.5" fill="#475569">Java · Kotlin · Python · Node.js · Android</text>
+    <text x="82" y="288" font-size="14" letter-spacing="1.2" fill="#64748B">Cairo, Egypt · building apps, games and small tools</text>
+  </g>
+</svg>
