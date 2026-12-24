@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img">
+<title>Selected Work</title>
+<rect x="1" y="1" width="898" height="118" rx="10" fill="#0a1020" stroke="#22304f" stroke-width="2"/>
+<rect x="34" y="53" width="14" height="14" fill="#ff9d3d"/>
+<text x="70" y="75" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44"
+      font-weight="700" letter-spacing="7" fill="#f7f2e8" textLength="468" lengthAdjust="spacingAndGlyphs">SELECTED WORK</text>
+<text x="860" y="75" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+      font-size="44" font-weight="700" letter-spacing="2" fill="#ff9d3d">01</text>
+</svg>
