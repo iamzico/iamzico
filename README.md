@@ -40,34 +40,54 @@ android sdk  gradle  sqlite  git  linux
 zico@dev ~ % _
 ```
 
-<p align="center"><sub>A F T E R &nbsp; H O U R S</sub></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="scene-night.gif">
-  <source media="(prefers-color-scheme: light)" srcset="scene-dawn.gif">
-  <img src="scene-night.gif" alt="A man lying back on a rock ledge at night, looking up at a thin crescent moon while clouds drift past it, a valley of city lights far below" width="100%">
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="head-work-dark.png">
   <img src="head-work.png" alt="Selected work" width="100%">
 </picture>
 
-**Refiq AI** · <sub>Kotlin · Android · Gemini</sub>
+<p align="center"><sub>A F T E R &nbsp; H O U R S</sub></p>
 
-It floats over your screen and answers out loud. You keep working, it keeps up.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="after-hours-dots-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="after-hours-dots-dawn.svg">
+  <img src="after-hours-dots-night.svg" alt="A figure made of thousands of dots, lying back on a rock ledge and looking up at a thin crescent moon while dotted clouds drift past it" width="100%">
+</picture>
 
-**Refiq PDF** · <sub>Kotlin · Android</sub>
+<table width="100%">
+  <tr>
+    <td>
+      <b>Refiq AI</b> &nbsp;·&nbsp; <sub>Kotlin · Android · Gemini</sub><br>
+      It floats over your screen and answers out loud. You keep working, it keeps up.
+    </td>
+  </tr>
+</table>
 
-A PDF tool that treats Arabic as a first language. Read it, mark it, rebuild it, export it.
+<table width="100%">
+  <tr>
+    <td>
+      <b>Refiq PDF</b> &nbsp;·&nbsp; <sub>Kotlin · Android</sub><br>
+      A PDF tool that treats Arabic as a first language. Read it, mark it, rebuild it, export it.
+    </td>
+  </tr>
+</table>
 
-**Mighter** · <sub>Java · WebView</sub>
+<table width="100%">
+  <tr>
+    <td>
+      <b>Mighter</b> &nbsp;·&nbsp; <sub>Java · WebView</sub><br>
+      Twenty-four stages of an Arabic platformer. Built for Android, plays on a PC too.
+    </td>
+  </tr>
+</table>
 
-Twenty-four stages of an Arabic platformer. Built for Android, plays on a PC too.
-
-**Ciraft** · <sub>Java · Luanti</sub>
-
-A block world you can break and rebuild. Built on Luanti.
+<table width="100%">
+  <tr>
+    <td>
+      <b>Ciraft</b> &nbsp;·&nbsp; <sub>Java · Luanti</sub><br>
+      A block world you can break and rebuild. Built on Luanti.
+    </td>
+  </tr>
+</table>
 
 <sub>None of this is public source yet. Ask, and I'll send you a build.</sub>
 
@@ -76,7 +96,7 @@ A block world you can break and rebuild. Built on Luanti.
   <img src="head-toolbox.png" alt="The toolbox" width="100%">
 </picture>
 
-<img src="stack.svg" alt="Java, Kotlin, Python, JavaScript, Node.js, Android, Gradle, SQLite, Git, Linux" width="100%">
+<img src="toolbox-shields.svg" alt="Java, Kotlin, Python, JavaScript, Node.js, Android, Gradle, SQLite, Git, Linux" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="head-elsewhere-dark.png">
@@ -98,4 +118,4 @@ A block world you can break and rebuild. Built on Luanti.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="thread-dark.svg">
   <img src="thread-light.svg" alt="" width="100%">
-</picture>
+</picture> language. Read it, mark it, rebuild it, export it.
