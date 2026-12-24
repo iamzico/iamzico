@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/typing.svg" alt="Android developer, I am Zico" width="400" height="68"/>
+  <img src="assets/typing.svg" alt="Android developer, I am Zico" width="100%"/>
 </div>
 
 <div align="center">
@@ -27,6 +27,10 @@
 | **Refiq PDF** | A PDF viewer and editor built around Arabic text and fonts | On my phone |
 | **[Mighter](https://github.com/iamzico?tab=repositories)** | A 24 stage Arabic platformer: 4 characters with perks and levels, hidden coins, endless mode | Open source |
 | **Ciraft** | A voxel sandbox you can build in and fly around | In progress |
+
+<div align="center">
+  <img src="assets/after-hours.svg" alt="A figure made of dots, lying back on a ledge above Cairo, looking up at you, with a speech bubble that says Hi iam zico, then Welcome to my profile" width="100%"/>
+</div>
 
 <div align="center">
   <img src="assets/char-hacker.svg" alt="" height="170"/>
