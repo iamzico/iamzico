@@ -55,7 +55,7 @@ zico@dev ~ % _
 
 <table width="100%">
   <tr>
-    <td>
+    <td width="100%">
       <b>Refiq AI</b> &nbsp;·&nbsp; <sub>Kotlin · Android · Gemini</sub><br>
       It floats over your screen and answers out loud. You keep working, it keeps up.
     </td>
@@ -64,7 +64,7 @@ zico@dev ~ % _
 
 <table width="100%">
   <tr>
-    <td>
+    <td width="100%">
       <b>Refiq PDF</b> &nbsp;·&nbsp; <sub>Kotlin · Android</sub><br>
       A PDF tool that treats Arabic as a first language. Read it, mark it, rebuild it, export it.
     </td>
@@ -73,7 +73,7 @@ zico@dev ~ % _
 
 <table width="100%">
   <tr>
-    <td>
+    <td width="100%">
       <b>Mighter</b> &nbsp;·&nbsp; <sub>Java · WebView</sub><br>
       Twenty-four stages of an Arabic platformer. Built for Android, plays on a PC too.
     </td>
@@ -82,7 +82,7 @@ zico@dev ~ % _
 
 <table width="100%">
   <tr>
-    <td>
+    <td width="100%">
       <b>Ciraft</b> &nbsp;·&nbsp; <sub>Java · Luanti</sub><br>
       A block world you can break and rebuild. Built on Luanti.
     </td>
