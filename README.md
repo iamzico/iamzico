@@ -10,15 +10,12 @@
 <sub>Kotlin · Java · Python · Node.js · Android</sub></p>
 
 <p align="center">
-  <a href="https://github.com/iamzico"><img src="btn-github.svg" alt="GitHub" height="34"></a>
-  <a href="https://www.youtube.com/@iam-zico"><img src="btn-youtube.svg" alt="YouTube" height="34"></a>
-  <a href="https://hi.iamzico.com/learn"><img src="btn-learn.svg" alt="Learn zico" height="34"></a>
-</p>
-
-<p align="center">
-  <a href="https://pypi.org/user/zico.ra/"><img src="btn-pypi.svg" alt="PyPI" height="34"></a>
-  <a href="https://t.me/Dev_Zico"><img src="btn-telegram.svg" alt="Telegram" height="34"></a>
-  <a href="mailto:hi@iamzico.com"><img src="btn-mail.svg" alt="Mail hi@iamzico.com" height="34"></a>
+  <a href="https://github.com/iamzico"><kbd>&nbsp;GitHub&nbsp;</kbd></a>&nbsp;
+  <a href="https://www.youtube.com/@iam-zico"><kbd>&nbsp;YouTube&nbsp;</kbd></a>&nbsp;
+  <a href="https://hi.iamzico.com/learn"><kbd>&nbsp;Learn&nbsp;</kbd></a>&nbsp;
+  <a href="https://pypi.org/user/zico.ra/"><kbd>&nbsp;PyPI&nbsp;</kbd></a>&nbsp;
+  <a href="https://t.me/Dev_Zico"><kbd>&nbsp;Telegram&nbsp;</kbd></a>&nbsp;
+  <a href="mailto:hi@iamzico.com"><kbd>&nbsp;Mail&nbsp;</kbd></a>
 </p>
 
 <p align="center"><b>04</b> apps &nbsp;·&nbsp; <b>10</b> technologies &nbsp;·&nbsp; <b>24</b> stages in Mighter</p>
@@ -71,13 +68,10 @@ linux
 <p><sub>0 4 &nbsp; / &nbsp; E L S E W H E R E</sub></p>
 
 <p align="center">
-  <a href="https://github.com/zico-ra"><img src="btn-zicora.svg" alt="Second GitHub account, zico.ra" height="34"></a>
-  <a href="https://panel.3ii.us.ci/"><img src="btn-3ii.svg" alt="3ii panel" height="34"></a>
-  <a href="https://hi.iamzico.com"><img src="btn-linkdrop.svg" alt="LinkDrop" height="34"></a>
-</p>
-
-<p align="center">
-  <a href="https://app.3ii.us.ci/"><img src="btn-viarist.svg" alt="Viarist" height="34"></a>
-  <a href="https://gist.github.com/iamzico"><img src="btn-gists.svg" alt="Gists" height="34"></a>
-  <a href="https://github.com/iamzico?tab=repositories"><img src="btn-repos.svg" alt="Repositories" height="34"></a>
+  <a href="https://github.com/zico-ra"><kbd>&nbsp;zico.ra&nbsp;</kbd></a>&nbsp;
+  <a href="https://panel.3ii.us.ci/"><kbd>&nbsp;3ii&nbsp;</kbd></a>&nbsp;
+  <a href="https://hi.iamzico.com"><kbd>&nbsp;LinkDrop&nbsp;</kbd></a>&nbsp;
+  <a href="https://app.3ii.us.ci/"><kbd>&nbsp;Viarist&nbsp;</kbd></a>&nbsp;
+  <a href="https://gist.github.com/iamzico"><kbd>&nbsp;Gists&nbsp;</kbd></a>&nbsp;
+  <a href="https://github.com/iamzico?tab=repositories"><kbd>&nbsp;Repositories&nbsp;</kbd></a>
 </p>
