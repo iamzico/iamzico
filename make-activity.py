@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 DARK = dict(
     label="#8fa8d4", big="#f2f7ff", sub="#5d729e",
-    dot=["#141c30", "#1b2740", "#2c4370", "#7f9bd0", "#ffcf8a"],
+    dot=["#1a2338", "#1b2740", "#2c4370", "#7f9bd0", "#ffcf8a"],
     rule="#1b2740",
 )
 LIGHT = dict(
@@ -102,8 +102,8 @@ def build(days, pal, out_path):
         '<text x="%d" y="114" font-size="11.5" letter-spacing="2.6" fill="%s">CONTRIBUTIONS / 12 MONTHS</text>' % (PAD, pal["sub"]),
         '<text x="%d" y="150" font-size="12" fill="%s">streak now %d</text>' % (PAD, pal["sub"], cur),
         '<text x="%d" y="168" font-size="12" fill="%s">longest %d &#183; best day %d</text>' % (PAD, pal["sub"], best, peak),
-        '<line x1="%d" y1="40" x2="%d" y2="40" stroke="%s" stroke-width="1"/>' % (GRID_X, W, pal["rule"]),
-        '<text x="%d" y="30" font-size="10" letter-spacing="2.4" fill="%s">THE LAST 53 WEEKS</text>' % (GRID_X, pal["sub"]),
+        '<line x1="%d" y1="40" x2="%d" y2="40" stroke="%s" stroke-width="1"/>' % (GRID_X, int(GRID_X + 52 * CELL + R), pal["rule"]),
+        '<text x="%d" y="30" font-size="11" letter-spacing="2.4" fill="%s">THE LAST 53 WEEKS</text>' % (GRID_X, pal["sub"]),
     ]
     for ci, col in enumerate(cols):
         for ri, (d, lvl, c) in enumerate(col):
