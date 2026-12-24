@@ -118,4 +118,4 @@ zico@dev ~ % _
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="thread-dark.svg">
   <img src="thread-light.svg" alt="" width="100%">
-</picture> language. Read it, mark it, rebuild it, export it.
+</picture>
