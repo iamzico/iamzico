@@ -41,6 +41,11 @@ zico@dev ~ % _
 ```
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="activity-dots.svg">
+  <img src="activity-dots-light.svg" alt="Contribution panel: 73 contributions in the last year, a three day streak, drawn as a grid of dots" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="head-work-dark.png">
   <img src="head-work.png" alt="Selected work" width="100%">
 </picture>
