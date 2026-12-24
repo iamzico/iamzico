@@ -40,15 +40,17 @@ android sdk  gradle  sqlite  git  linux
 zico@dev ~ % _
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="head-work-dark.png">
-  <img src="head-work.png" alt="Selected work" width="100%">
-</picture>
+<p align="center"><sub>A F T E R &nbsp; H O U R S</sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="scene-night.gif">
   <source media="(prefers-color-scheme: light)" srcset="scene-dawn.gif">
   <img src="scene-night.gif" alt="A man lying back on a rock ledge at night, looking up at a thin crescent moon while clouds drift past it, a valley of city lights far below" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="head-work-dark.png">
+  <img src="head-work.png" alt="Selected work" width="100%">
 </picture>
 
 **Refiq AI** · <sub>Kotlin · Android · Gemini</sub>
