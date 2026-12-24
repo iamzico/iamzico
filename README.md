@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/card.png" alt="Zico, developer, Cairo" width="100%"/>
+  <img src="assets/card.svg" alt="Zico, developer, Cairo" width="100%"/>
 </div>
 
 <div align="center">
-  <img src="assets/typing3.svg" alt="Android developer" width="400" height="68"/>
+  <img src="assets/typing.svg" alt="Android developer, I am Zico" width="400" height="68"/>
 </div>
 
 <div align="center">
@@ -16,25 +16,8 @@
 </div>
 
 <div align="center">
-  <img src="assets/char-fire.png" alt="" height="170"/>
+  <img src="assets/char-fire.svg" alt="" height="170"/>
 </div>
-
-```console
-zico@cairo:~$ whoami
-zico, developer, Cairo
-
-zico@cairo:~$ cat stack.txt
-Java · Python · JavaScript · Node.js
-Kotlin · Android · SQL
-
-zico@cairo:~$ ls ~/projects
-refiq-ai  refiq-pdf  mighter  ciraft
-
-zico@cairo:~$ cat about.md
-Android apps for my own phone, and
-whatever else the idea needs. Built to
-keep working when the network is gone.
-```
 
 ### What I am building
 
@@ -46,7 +29,7 @@ keep working when the network is gone.
 | **Ciraft** | A voxel sandbox you can build in and fly around | In progress |
 
 <div align="center">
-  <img src="assets/char-hacker.png" alt="" height="170"/>
+  <img src="assets/char-hacker.svg" alt="" height="170"/>
 </div>
 
 ### Languages and tools
