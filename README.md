@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img src="banner-dark.svg" alt="iam zico — Android Developer" width="100%">
+  <img src="banner-dark.svg" alt="iam zico, Android Developer" width="100%">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ```console
 zico@dev ~ % whoami
-zico — Android developer, Cairo. I build apps and games, and I like them fast.
+zico, Android developer in Cairo. I build apps and games, and I like them fast.
 
 zico@dev ~ % ls
 ciraft/  mighter/  refiq-ai/  refiq-pdf/  stack.txt
@@ -22,7 +22,7 @@ zico@dev ~ % cat stack.txt
 kotlin  java  python  javascript  node.js
 android sdk  gradle  sqlite  git  linux
 
-zico@dev ~ % ▍
+zico@dev ~ % _
 ```
 
 ## Projects
@@ -30,7 +30,7 @@ zico@dev ~ % ▍
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
 | **Refiq AI** | Floating AI assistant for Android. Talk to it and it answers, with your screen in view. | Kotlin · Android · Gemini |
-| **Refiq PDF** | PDF viewer and editor — pages, text, shapes, Arabic fonts, export. | Kotlin · Android |
+| **Refiq PDF** | PDF viewer and editor: pages, text, shapes, Arabic fonts, export. | Kotlin · Android |
 | **Mighter** ![PC version](https://img.shields.io/badge/PC%20version-22C55E?style=flat-square&logo=windows&logoColor=white) | 24-stage Arabic platformer for Android, playable on PC too. | Java · WebView |
 | **Ciraft** | Minecraft-style sandbox world, built on Luanti. | Java · Luanti |
 
@@ -53,6 +53,6 @@ zico@dev ~ % ▍
 
 ## Elsewhere
 
-- **Learn zico** — [hi.iamzico.com/learn](https://hi.iamzico.com/learn)
-- **3ii** — [panel.3ii.us.ci](https://panel.3ii.us.ci/)
-- **Mail** — [hi@iamzico.com](mailto:hi@iamzico.com)
+- **Learn zico**: [hi.iamzico.com/learn](https://hi.iamzico.com/learn)
+- **3ii**: [panel.3ii.us.ci](https://panel.3ii.us.ci/)
+- **Mail**: [hi@iamzico.com](mailto:hi@iamzico.com)
