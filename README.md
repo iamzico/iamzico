@@ -56,7 +56,7 @@ A block world you can break and rebuild. Built on Luanti.</p>
 
 <p><sub>0 2 &nbsp; / &nbsp; A F T E R &nbsp; H O U R S</sub></p>
 
-<img src="plate-after-hours.jpg" alt="The same figure, later: lying back on the ledge with his arms behind his head and his knees up, looking at a thin crescent moon over the city" width="100%">
+<img src="plate-night.jpg" alt="The same figure, later: lying back on the ledge with his arms behind his head and his knees up, looking at a thin crescent moon over the city" width="100%">
 
 <p><sub>0 3 &nbsp; / &nbsp; S T A C K</sub></p>
 
