@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img src="banner-dark.svg" alt="iam zico, Android Developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.jpg">
+  <img src="banner-dark.jpg" alt="iam zico, Android Developer" width="100%">
 </picture>
 
 <p align="center">
