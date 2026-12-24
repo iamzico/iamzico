@@ -16,14 +16,15 @@
 
 ```console
 zico@dev ~ % whoami
-zico. Cairo. I build apps and games, and I build them fast.
+zico. Cairo. I build apps and games.
 
 zico@dev ~ % ls
 refiq-ai/  refiq-pdf/  mighter/  ciraft/
 
 zico@dev ~ % cat stack.txt
-kotlin  java  python  javascript  node.js
-android sdk  gradle  sqlite  git  linux
+kotlin  java  python  javascript
+node.js  android sdk  gradle
+sqlite  git  linux
 
 zico@dev ~ % _
 ```
