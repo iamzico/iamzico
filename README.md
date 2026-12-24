@@ -5,15 +5,15 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/iamzico"><img src="btn-github.svg" alt="GitHub" height="30"></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@iam-zico"><img src="btn-youtube.svg" alt="YouTube" height="30"></a>&nbsp;&nbsp;
-  <a href="https://hi.iamzico.com/learn"><img src="btn-learn.svg" alt="Learn zico" height="30"></a>
+  <a href="https://github.com/iamzico"><img src="btn-github.svg" alt="GitHub" height="34"></a>
+  <a href="https://www.youtube.com/@iam-zico"><img src="btn-youtube.svg" alt="YouTube" height="34"></a>
+  <a href="https://hi.iamzico.com/learn"><img src="btn-learn.svg" alt="Learn zico" height="34"></a>
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/user/zico.ra/"><img src="btn-pypi.svg" alt="PyPI" height="30"></a>&nbsp;&nbsp;
-  <a href="https://t.me/Dev_Zico"><img src="btn-telegram.svg" alt="Telegram" height="30"></a>&nbsp;&nbsp;
-  <a href="mailto:hi@iamzico.com"><img src="btn-mail.svg" alt="Mail hi@iamzico.com" height="30"></a>
+  <a href="https://pypi.org/user/zico.ra/"><img src="btn-pypi.svg" alt="PyPI" height="34"></a>
+  <a href="https://t.me/Dev_Zico"><img src="btn-telegram.svg" alt="Telegram" height="34"></a>
+  <a href="mailto:hi@iamzico.com"><img src="btn-mail.svg" alt="Mail hi@iamzico.com" height="34"></a>
 </p>
 
 <picture>
@@ -46,36 +46,22 @@ zico@dev ~ % _
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="scene-refiq-ai-dark.svg">
-  <img src="scene-refiq-ai-light.svg" alt="A glass sphere of light breathing above a quiet city, rings turning around it" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="scene-night.gif">
+  <source media="(prefers-color-scheme: light)" srcset="scene-dawn.gif">
+  <img src="scene-night.gif" alt="A man lying back on a rock ledge at night, looking up at a thin crescent moon while clouds drift past it, a valley of city lights far below" width="100%">
 </picture>
 
 **Refiq AI** · <sub>Kotlin · Android · Gemini</sub>
 
 It floats over your screen and answers out loud. You keep working, it keeps up.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="scene-refiq-pdf-dark.svg">
-  <img src="scene-refiq-pdf-light.svg" alt="Pages lifting off a desk, turning into ink strokes as they rise" width="100%">
-</picture>
-
 **Refiq PDF** · <sub>Kotlin · Android</sub>
 
 A PDF tool that treats Arabic as a first language. Read it, mark it, rebuild it, export it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="scene-mighter-dark.svg">
-  <img src="scene-mighter-light.svg" alt="A figure leaping above the rooftops of an old city at sunset" width="100%">
-</picture>
-
 **Mighter** · <sub>Java · WebView</sub>
 
 Twenty-four stages of an Arabic platformer. Built for Android, plays on a PC too.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="scene-ciraft-dark.svg">
-  <img src="scene-ciraft-light.svg" alt="Blocks of a world drifting apart in the sky, turning slowly inside a halo of light" width="100%">
-</picture>
 
 **Ciraft** · <sub>Java · Luanti</sub>
 
@@ -96,15 +82,15 @@ A block world you can break and rebuild. Built on Luanti.
 </picture>
 
 <p align="center">
-  <a href="https://github.com/zico-ra"><img src="btn-zicora.svg" alt="Second GitHub account, zico.ra" height="30"></a>&nbsp;&nbsp;
-  <a href="https://panel.3ii.us.ci/"><img src="btn-3ii.svg" alt="3ii panel" height="30"></a>&nbsp;&nbsp;
-  <a href="https://hi.iamzico.com"><img src="btn-linkdrop.svg" alt="LinkDrop" height="30"></a>
+  <a href="https://github.com/zico-ra"><img src="btn-zicora.svg" alt="Second GitHub account, zico.ra" height="34"></a>
+  <a href="https://panel.3ii.us.ci/"><img src="btn-3ii.svg" alt="3ii panel" height="34"></a>
+  <a href="https://hi.iamzico.com"><img src="btn-linkdrop.svg" alt="LinkDrop" height="34"></a>
 </p>
 
 <p align="center">
-  <a href="https://app.3ii.us.ci/"><img src="btn-viarist.svg" alt="Viarist" height="30"></a>&nbsp;&nbsp;
-  <a href="https://gist.github.com/iamzico"><img src="btn-gists.svg" alt="Gists" height="30"></a>&nbsp;&nbsp;
-  <a href="https://github.com/iamzico?tab=repositories"><img src="btn-repos.svg" alt="Repositories" height="30"></a>
+  <a href="https://app.3ii.us.ci/"><img src="btn-viarist.svg" alt="Viarist" height="34"></a>
+  <a href="https://gist.github.com/iamzico"><img src="btn-gists.svg" alt="Gists" height="34"></a>
+  <a href="https://github.com/iamzico?tab=repositories"><img src="btn-repos.svg" alt="Repositories" height="34"></a>
 </p>
 
 <picture>
