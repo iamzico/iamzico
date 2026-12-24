@@ -1,2 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 62" width="206" height="62" role="img" aria-label="PYPI">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.55" stop-color="#ffffff" stop-opacity="0.02"/><stop offset="1" stop-color="#000000" stop-opacity="0.22"/></linearGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.3"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><clipPath id="cp"><rect width="206" height="62" rx="14"/></clipPath></defs><g clip-path="url(#cp)"><rect width="206" height="62" fill="#2E5F8F"/><rect width="206" height="62" fill="url(#bg)"/><rect x="0" y="0" width="206" height="62" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.4" rx="14"/><rect x="-70" y="-10" width="52" height="82" fill="url(#sw)" transform="skewX(-18)" opacity=".9"><animate attributeName="x" values="-80;240" dur="7s" repeatCount="indefinite"/></rect><rect x="10" y="10" width="42" height="42" rx="11" fill="#000000" opacity=".22"/><g transform="translate(31 31)"><path d="M 0 -8 L 9 -3 L 9 5 L 0 10 L -9 5 L -9 -3 Z" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/><path d="M -9 -3 L 0 2 L 9 -3 M 0 2 L 0 10" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".7"/></g><text x="64" y="40" font-family="Verdana,DejaVu Sans,sans-serif" font-size="21" font-weight="700" letter-spacing="1.4" fill="#ffffff">PYPI</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="76.9" height="34.0" viewBox="0 0 76.9 34.0" role="img" aria-label="PyPI">
+<title>PyPI</title>
+<defs>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4a5364"/>
+    <stop offset="0.42" stop-color="#333b4b"/>
+    <stop offset="0.58" stop-color="#262d3a"/>
+    <stop offset="1" stop-color="#1a1f29"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+    <stop offset="0.7" stop-color="#ffffff" stop-opacity="0.06"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="well" cx="0.5" cy="0.32" r="0.75">
+    <stop offset="0" stop-color="#04060b"/>
+    <stop offset="0.75" stop-color="#101620"/>
+    <stop offset="1" stop-color="#2b3444"/>
+  </radialGradient>
+  <filter id="drop" x="-25%" y="-40%" width="150%" height="200%">
+    <feDropShadow dx="0" dy="2.6" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.6"/>
+  </filter>
+  <filter id="blur1" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="0.8"/>
+  </filter>
+</defs>
+<g>
+  <rect x="1.5" y="2.9" width="73.9" height="28.8" rx="9.2" fill="#000000" filter="url(#drop)" opacity="0.85"/>
+  <rect x="1.5" y="2.9" width="73.9" height="28.8" rx="9.2" fill="#080b11"/>
+  <rect class="body" x="1.5" y="1.2" width="73.9" height="29.4" rx="9.2" fill="url(#face)" stroke="#05070b" stroke-opacity="0.9" stroke-width="1"/>
+  <rect x="2.6" y="2.2" width="71.7" height="15.1" rx="7.6" fill="url(#gloss)"/>
+  <path d="M10.6 2.1 H66.30000000000001" stroke="#ffffff" stroke-opacity="0.40" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M4.2 30.4 H72.7" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="18.2" cy="16.9" r="9.4" fill="url(#well)"/>
+  <circle cx="18.2" cy="16.9" r="9.4" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="0.9"/>
+  <path d="M10.40 9.00 a8.00 8.00 0 0 1 15.60 0" fill="none" stroke="#000000" stroke-opacity="0.5" stroke-width="1.6" filter="url(#blur1)"/>
+  <g transform="translate(11.60 10.40) scale(0.55)" fill="#4f95c9"><path d="M23.922 13.58v3.912L20.55 18.72l-.078.055.052.037 3.45-1.256.026-.036v-3.997l-.053-.036-.025.092z M23.621 5.618l-3.04 1.107v3.912l3.339-1.215V5.509zM23.92 13.457V9.544l-3.336 1.215v3.913zM20.47 14.71V10.8L17.17 12v3.913zM17.034 19.996v-3.912l-3.313 1.206v3.912zM17.17 16.057v3.868l3.314-1.206V14.85l-3.314 1.206zm2.093 1.882c-.367.134-.663-.074-.663-.463s.296-.814.663-.947c.365-.133.662.075.662.464s-.297.814-.662.946z M13.225 9.315l.365-.132-3.285-1.197-3.323 1.21.102.037 3.184 1.16zM20.507 10.664V6.751L17.17 7.965v3.913zM17.058 11.918V8.005l-3.302 1.202v3.912zM13.643 9.246l-3.336 1.215v3.913l3.336-1.215zM6.907 13.165l3.322 1.209v-3.913L6.907 9.252z M10.34 7.873l3.281 1.193V5.198l-3.28-1.193zM20.507 2.715L17.19 3.922v3.913l3.317-1.207zM16.95 3.903L13.724 2.73l-3.269 1.19 3.225 1.174zM15.365 4.606l-1.624.592v3.868l3.317-1.207V3.991l-1.693.615zm-.391 2.778c-.367.134-.662-.074-.662-.464s.295-.813.662-.946c.366-.133.663.074.663.464s-.297.813-.663.946z M10.229 18.41v-3.914l-3.322-1.209V17.2zM13.678 17.182v-3.913l-3.371 1.227v3.913z M13.756 17.154l3.3-1.2V12.04l-3.3 1.2zM13.678 21.217l-3.371 1.227v-3.912h-.078v3.912l-3.322-1.209v-3.913l-.053-.058-.025-.06-3.336-1.21v-3.948l.034.013 3.287 1.196.015-.078-3.261-1.187 3.26-1.187v-.109L3.876 9.62l-.307-.112 3.26-1.188v.877l.079-.055V6.769l3.257 1.185.058-.061L7.084 6.75l-.102-.037 3.24-1.179v-.083L6.854 6.677v.018l-.025.018v1.523L3.44 9.47v.02l-.025.017v4.007l-3.39 1.233v.019L0 14.784v3.995l.025.037 3.4 1.237.008-.006.007.01 3.4 1.238.008-.006.006.01 3.4 1.237.014-.009.012.01 3.45-1.256.026-.037-.078-.027zM3.493 9.563l3.257 1.185-3.257 1.187V9.562zM3.4 19.96L.078 18.752v-3.913l2.361.86.96.349v3.913zm.015-3.99L.335 14.85l-.182-.066 3.262-1.187v2.374zm3.399 5.231l-3.321-1.209v-3.912l3.321 1.209v3.912zM23.791 5.434l-3.21-1.17v2.338zM20.387 2.643l-3.24-1.18-3.27 1.19 3.247 1.182z"/></g>
+  <text x="34.2" y="22.02" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="12.6" font-weight="600" letter-spacing="0.22" fill="#05070b" opacity="0.55">PyPI</text>
+  <text x="34.2" y="21.47" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="12.6" font-weight="600" letter-spacing="0.22" fill="#f3f6fb">PyPI</text>
+</g>
+</svg>
