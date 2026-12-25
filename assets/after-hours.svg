@@ -2075,7 +2075,7 @@
     
   <g stroke-width="2.2"><path d="M371 99zm-83 1zm117 0zm-36 6zm-24 2zm26 0zm31 0zm-206 1zm31 1zm117 1zm-34 2zm104 3zm-10 2zm-4 5zm-5 2zm14 3zm-60 1zm-181 1zm185 0zm36 0zm-23 1zm-8 1z"/></g></g>
 </g>
-<g fill="none" stroke-linecap="round" id="bubble-say-2"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.92;0.96;1" dur="13.0s" begin="0s" repeatCount="indefinite" calcMode="linear"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0;0 6;0 6" keyTimes="0;0.50;0.54;0.92;0.96;1" dur="13.0s" begin="0s" repeatCount="indefinite" calcMode="linear"/>
+<g fill="none" stroke-linecap="round" id="bubble-say-2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.92;0.96;1" dur="13.0s" begin="0s" repeatCount="indefinite" calcMode="linear"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0;0 6;0 6" keyTimes="0;0.50;0.54;0.92;0.96;1" dur="13.0s" begin="0s" repeatCount="indefinite" calcMode="linear"/>
   <g fill="none" stroke-linecap="round" stroke="#f6e7cb" stroke-opacity="0.958333">
     
     
