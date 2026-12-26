@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 196" width="830" height="196" role="img">
-<title>SIGNAL - 102 contributions in the last year</title>
+<title>SIGNAL - 104 contributions in the last year</title>
 <desc>Every mark is a circle placed by a script from the public contribution calendar. Regenerated daily by a GitHub Action.</desc>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <text x="14" y="26" font-size="12.5" letter-spacing="4.6" fill="#8fa8d4">SIGNAL</text>
-<text x="14" y="92" font-size="58" fill="#f2f7ff" font-weight="600">102</text>
+<text x="14" y="92" font-size="58" fill="#f2f7ff" font-weight="600">104</text>
 <text x="14" y="114" font-size="11.5" letter-spacing="2.6" fill="#5d729e">CONTRIBUTIONS / 12 MONTHS</text>
 <text x="14" y="150" font-size="12" fill="#5d729e">streak now 0</text>
-<text x="14" y="168" font-size="12" fill="#5d729e">longest 3 &#183; best day 95</text>
+<text x="14" y="168" font-size="12" fill="#5d729e">longest 4 &#183; best day 95</text>
 <line x1="252" y1="40" x2="743" y2="40" stroke="#1b2740" stroke-width="1"/>
 <text x="252" y="30" font-size="11" letter-spacing="2.4" fill="#5d729e">THE LAST 53 WEEKS</text>
 <circle cx="252.0" cy="62.0" r="2.05" fill="#1a2338"/>
@@ -378,5 +378,6 @@
 <circle cx="740.8" cy="80.8" r="3.15" fill="#1b2740"/>
 <circle cx="740.8" cy="90.2" r="3.15" fill="#ffcf8a"/>
 <circle cx="740.8" cy="99.6" r="3.15" fill="#ffcf8a"/>
-<circle cx="740.8" cy="109.0" r="2.05" fill="#1a2338"/>
+<circle cx="740.8" cy="109.0" r="3.15" fill="#2c4370"/>
+<circle cx="740.8" cy="118.4" r="2.05" fill="#1a2338"/>
 </g></svg>
