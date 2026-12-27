@@ -368,16 +368,10 @@
 <circle cx="722.0" cy="118.4" r="2.05" fill="#e9e2d6"/>
 <circle cx="731.4" cy="62.0" r="2.05" fill="#e9e2d6"/>
 <circle cx="731.4" cy="71.4" r="2.05" fill="#e9e2d6"/>
-<circle cx="731.4" cy="80.8" r="2.05" fill="#e9e2d6"/>
-<circle cx="731.4" cy="90.2" r="2.05" fill="#e9e2d6"/>
-<circle cx="731.4" cy="99.6" r="2.05" fill="#e9e2d6"/>
-<circle cx="731.4" cy="109.0" r="2.05" fill="#e9e2d6"/>
+<circle cx="731.4" cy="80.8" r="3.15" fill="#d3c8b6"/>
+<circle cx="731.4" cy="90.2" r="3.15" fill="#c9803a"/>
+<circle cx="731.4" cy="99.6" r="3.15" fill="#c9803a"/>
+<circle cx="731.4" cy="109.0" r="3.15" fill="#b3a086"/>
 <circle cx="731.4" cy="118.4" r="2.05" fill="#e9e2d6"/>
 <circle cx="740.8" cy="62.0" r="2.05" fill="#e9e2d6"/>
-<circle cx="740.8" cy="71.4" r="2.05" fill="#e9e2d6"/>
-<circle cx="740.8" cy="80.8" r="3.15" fill="#d3c8b6"/>
-<circle cx="740.8" cy="90.2" r="3.15" fill="#c9803a"/>
-<circle cx="740.8" cy="99.6" r="3.15" fill="#c9803a"/>
-<circle cx="740.8" cy="109.0" r="3.15" fill="#b3a086"/>
-<circle cx="740.8" cy="118.4" r="2.05" fill="#e9e2d6"/>
 </g></svg>
